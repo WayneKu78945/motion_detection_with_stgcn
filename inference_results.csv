@@ -1,0 +1,6 @@
+﻿video_name,video_path,category,subject_id,exercise_num,ground_truth_score,ground_truth_label,ground_truth_label_name,predicted_ts_score,predicted_label,predicted_label_name,confidence,prob_low,prob_mid,prob_high,is_confident,is_correct,total_frames,status
+Blur_rgb011214_104211,C:\Users\WayneKu\Desktop\project_2\video\CG\Expert\E_ID1\Es5\rgb\Blur_rgb011214_104211.mp4,CG/Expert,E_ID1,5,48.333333333333336,2,high,35.53,1,mid,0.6611,0.1518,0.6611,0.1871,True,False,945,success
+Blur_rgb011214_104814,C:\Users\WayneKu\Desktop\project_2\video\CG\Expert\E_ID10\Es5\rgb\Blur_rgb011214_104814.mp4,CG/Expert,E_ID10,5,42.666666666666664,2,high,37.8,1,mid,0.4981,0.1576,0.4981,0.3443,False,False,792,success
+Blur_rgb011214_105314,C:\Users\WayneKu\Desktop\project_2\video\CG\Expert\E_ID11\Es5\rgb\Blur_rgb011214_105314.mp4,CG/Expert,E_ID11,5,39.666666666666664,1,mid,37.21,1,mid,0.5362,0.1584,0.5362,0.3054,True,True,551,success
+Blur_rgb011214_105934,C:\Users\WayneKu\Desktop\project_2\video\CG\Expert\E_ID12\Es5\rgb\Blur_rgb011214_105934.mp4,CG/Expert,E_ID12,5,43.0,2,high,37.37,1,mid,0.5247,0.1587,0.5247,0.3166,True,False,726,success
+Blur_rgb021214_115727,C:\Users\WayneKu\Desktop\project_2\video\CG\Expert\E_ID13\Es5\rgb\Blur_rgb021214_115727.mp4,CG/Expert,E_ID13,5,41.666666666666664,1,mid,41.63,2,high,0.5289,0.0872,0.384,0.5289,False,False,498,success

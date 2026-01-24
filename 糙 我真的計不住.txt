@@ -1,0 +1,30 @@
+.\.venv\Scripts\python.exe test_model.py
+.\.venv\Scripts\python.exe test_model_all_video.py
+conda env list
+conda activate
+
+Split 資訊】
+  train: 59 個影片
+  val: 15 個影片
+
+【Annotations 資訊】
+  總數量: 74 個
+
+【分數統計】
+  最小分數: 0.00
+  最大分數: 2.00
+  平均分數: 1.12
+  標準差: 0.80
+
+【幀數統計】
+  最少幀數: 300
+  最多幀數: 1022
+  平均幀數: 565.9
+
+【範例資料 (第 1 個)】
+  frame_dir: Blur_rgb011214_104211
+  label (分數): 2
+  score (分數): 48.333333333333336
+  total_frames: 945
+------------------------------------------
+  總幀數: 41877
